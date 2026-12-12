@@ -40,6 +40,15 @@ The first six loops are procedural animations made by Teruns. The two editor dem
 
 ## Explore other creators
 
-[Search 145 links to creator posts](https://teruns.com/gallery?tab=sources&utm_source=github&utm_medium=gallery_readme&utm_campaign=gallery&utm_content=sources) across motion graphics, games, 3D scenes, explainers, launch films and comparisons. The [source catalog](https://github.com/yihui-dev/awesome-gpt-astra-6-3) by yihui-dev provides the original references. Third-party media belong to their respective creators. [Catalog license](https://teruns.com/gallery/catalog-license.txt)
+[Browse the creator index](https://teruns.com/gallery?tab=sources&utm_source=github&utm_medium=gallery_readme&utm_campaign=gallery&utm_content=sources) by topic, model or creator. Open the source post to see the work in its original context. Some links require an X account.
+
+| Explore | Start here |
+| --- | --- |
+| [Image references](https://teruns.com/gallery?tab=sources&q=Image&utm_source=github&utm_medium=gallery_readme&utm_campaign=gallery&utm_content=creator-images) | Poster layouts, clay portraits and miniature landscapes |
+| [Video references](https://teruns.com/gallery?tab=sources&q=Video&utm_source=github&utm_medium=gallery_readme&utm_campaign=gallery&utm_content=creator-videos) | Games, motion graphics and 3D environments |
+| [Nano Banana Pro](https://teruns.com/gallery?tab=sources&q=Nano%20Banana%20Pro&utm_source=github&utm_medium=gallery_readme&utm_campaign=gallery&utm_content=creator-nano) | Illustration and graphic design |
+| [GPT-6.3 Astra](https://teruns.com/gallery?tab=sources&q=GPT-6.3%20Astra&utm_source=github&utm_medium=gallery_readme&utm_campaign=gallery&utm_content=creator-astra) | Interactive scenes, explainers and launch films |
+
+Sources include [yihui-dev’s video catalogs](https://github.com/yihui-dev/awesome-gpt-astra-6-3), [YouMind’s prompt directory](https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts) and [Wikimedia Commons](https://commons.wikimedia.org/). Third-party works remain with their creators. [Catalog license](https://teruns.com/gallery/catalog-license.txt) · [Request a correction or removal](mailto:Support@teruns.com?subject=Gallery%20credit%20or%20removal)
 
 [Back to the tools](README.md) · [中文说明](README.zh-CN.md)
