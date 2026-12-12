@@ -1,4 +1,14 @@
-# Teruns 免费商品图与视频工具
+# Teruns · AI 生图、创意短片和免费工具
+
+打开[图片与视频案例库](https://teruns.com/gallery?utm_source=github&utm_medium=readme_zh&utm_campaign=gallery&utm_content=gallery)，查看 16 张 AI 图片和 8 条短片。可以复制创作提示词，直接用案例图片试做短片，也可以换成自己的照片。[English](README.md)
+
+| [水星日出](https://teruns.com/gallery/sunrise-on-mercury?utm_source=github&utm_medium=readme_zh&utm_campaign=gallery&utm_content=sunrise-on-mercury) | [日食光环](https://teruns.com/gallery/solar-veil?utm_source=github&utm_medium=readme_zh&utm_campaign=gallery&utm_content=solar-veil) | [繁花庭院](https://teruns.com/gallery/garden-in-bloom?utm_source=github&utm_medium=readme_zh&utm_campaign=gallery&utm_content=garden-in-bloom) | [动感字体](https://teruns.com/gallery/signal-press?utm_source=github&utm_medium=readme_zh&utm_campaign=gallery&utm_content=signal-press) |
+| --- | --- | --- | --- |
+| [![Sunrise on Mercury](https://teruns.com/gallery/sunrise-on-mercury.jpg)](https://teruns.com/gallery/sunrise-on-mercury?utm_source=github&utm_medium=readme_zh&utm_campaign=gallery&utm_content=sunrise-on-mercury) | [![Solar Veil](https://teruns.com/gallery/solar-veil.jpg)](https://teruns.com/gallery/solar-veil?utm_source=github&utm_medium=readme_zh&utm_campaign=gallery&utm_content=solar-veil) | [![A Garden in Bloom](https://teruns.com/gallery/garden-in-bloom.webp)](https://teruns.com/gallery/garden-in-bloom?utm_source=github&utm_medium=readme_zh&utm_campaign=gallery&utm_content=garden-in-bloom) | [![Signal Press](https://teruns.com/gallery/signal-press.jpg)](https://teruns.com/gallery/signal-press?utm_source=github&utm_medium=readme_zh&utm_campaign=gallery&utm_content=signal-press) |
+
+[24 件作品及来源](GALLERY.md) · [145 条 X 创作者原帖索引](https://teruns.com/gallery?tab=sources&utm_source=github&utm_medium=readme_zh&utm_campaign=gallery&utm_content=sources) · [免费离线工具包](https://github.com/Haihe2026/awesome-product-visuals/releases/tag/v1.0.0)
+
+## 免费创作工具
 
 | 想做什么 | 打开案例 |
 | --- | --- |
@@ -22,4 +32,4 @@ npx skills add Haihe2026/awesome-product-visuals --skill product-photo-resizer
 
 在支持 skills CLI 的环境中运行 `npx skills add Haihe2026/awesome-product-visuals --skill product-motion`，随后可以请助手「用我的水瓶照片做一条竖版新品短片，给我一个可修改的本地文件」。也可以下载本仓库，直接打开 skills/product-motion/editor.html。
 
-选图后检查主体居中和文字，点击 Export video 并保持当前窗口可见。浏览器支持的录制编码会决定输出 MP4 或 WebM。免费模板为 Nightfall，三种画幅均可使用。需要更多设计和 1080p 可选 [Studio](https://teruns.com/checkout?ref=product-motion&plan=motion_studio_v1&utm_source=github&utm_medium=readme_zh&utm_campaign=motion&utm_content=studio)，通过 Stripe 或 PayPal 一次性美元付款。
+选图后检查主体居中和文字，点击 Export video 并保持当前窗口可见。浏览器支持的录制编码会决定输出 MP4 或 WebM。免费模板为 Nightfall，三种画幅均可使用。需要更多设计和 1080p 可选 [Studio](https://teruns.com/checkout?ref=product-motion&plan=motion_studio_v1&utm_source=github&utm_medium=readme_zh&utm_campaign=motion&utm_content=studio)，支持 Stripe、PayPal 和 USDT（TRC20）一次性付款。

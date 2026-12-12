@@ -1,6 +1,16 @@
-# Free product photo and video tools
+# Teruns · AI images, motion and free creative tools
 
-Use real examples, swap in your photos and keep the exports. All three free tools run in a browser without sign-up. [简体中文](README.zh-CN.md) · [Download all offline editors](https://github.com/Haihe2026/awesome-product-visuals/archive/refs/heads/main.zip)
+Browse [16 AI images and 8 short films](https://teruns.com/gallery?utm_source=github&utm_medium=readme&utm_campaign=gallery&utm_content=gallery). Copy a prompt, try an image in the motion editor or start with a photo of your own. [简体中文](README.zh-CN.md)
+
+| [Sunrise on Mercury](https://teruns.com/gallery/sunrise-on-mercury?utm_source=github&utm_medium=readme&utm_campaign=gallery&utm_content=sunrise-on-mercury) | [Solar Veil](https://teruns.com/gallery/solar-veil?utm_source=github&utm_medium=readme&utm_campaign=gallery&utm_content=solar-veil) | [A Garden in Bloom](https://teruns.com/gallery/garden-in-bloom?utm_source=github&utm_medium=readme&utm_campaign=gallery&utm_content=garden-in-bloom) | [Signal Press](https://teruns.com/gallery/signal-press?utm_source=github&utm_medium=readme&utm_campaign=gallery&utm_content=signal-press) |
+| --- | --- | --- | --- |
+| [![Sunrise on Mercury](https://teruns.com/gallery/sunrise-on-mercury.jpg)](https://teruns.com/gallery/sunrise-on-mercury?utm_source=github&utm_medium=readme&utm_campaign=gallery&utm_content=sunrise-on-mercury) | [![Solar Veil](https://teruns.com/gallery/solar-veil.jpg)](https://teruns.com/gallery/solar-veil?utm_source=github&utm_medium=readme&utm_campaign=gallery&utm_content=solar-veil) | [![A Garden in Bloom](https://teruns.com/gallery/garden-in-bloom.webp)](https://teruns.com/gallery/garden-in-bloom?utm_source=github&utm_medium=readme&utm_campaign=gallery&utm_content=garden-in-bloom) | [![Signal Press](https://teruns.com/gallery/signal-press.jpg)](https://teruns.com/gallery/signal-press?utm_source=github&utm_medium=readme&utm_campaign=gallery&utm_content=signal-press) |
+
+[All 24 examples and credits](GALLERY.md) · [145 creator posts on X](https://teruns.com/gallery?tab=sources&utm_source=github&utm_medium=readme&utm_campaign=gallery&utm_content=sources) · [Offline editors](https://github.com/Haihe2026/awesome-product-visuals/releases/tag/v1.0.0)
+
+## Three free tools
+
+Make a video, compare two frames or resize a photo. All three editors work in your browser without sign-up.
 
 | Compare two photos | Publish a short clip |
 | --- | --- |
@@ -63,6 +73,6 @@ You can also download this repository and open [editor.html](skills/product-moti
 
 ## More tools
 
-[Studio edition](https://teruns.com/checkout?ref=product-motion&plan=motion_studio_v1&utm_source=github&utm_medium=readme&utm_campaign=motion&utm_content=studio) includes six designs and Full HD export. One payment through Stripe or PayPal. The free editor stays usable offline.
+[Studio edition](https://teruns.com/checkout?ref=product-motion&plan=motion_studio_v1&utm_source=github&utm_medium=readme&utm_campaign=motion&utm_content=studio) includes six designs and Full HD export. Pay once with Stripe, PayPal or USDT (TRC20). The free editor stays usable offline.
 
 [Check a listing photo](https://teruns.com/skills/listing-image-audit?utm_source=github&utm_medium=readme&utm_campaign=motion&utm_content=audit) · [Explore listing skills](https://github.com/Haihe2026/teruns-ai-skills)
