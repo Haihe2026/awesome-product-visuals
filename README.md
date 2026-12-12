@@ -1,4 +1,37 @@
-# Product Motion by Teruns
+# Free product photo and video tools
+
+Use real examples, swap in your photos and keep the exports. All three free tools run in a browser without sign-up. [简体中文](README.zh-CN.md) · [Download all offline editors](https://github.com/Haihe2026/awesome-product-visuals/archive/refs/heads/main.zip)
+
+| Compare two photos | Publish a short clip |
+| --- | --- |
+| [![Before and after a background edit](comparison.png)](https://teruns.com/before-after?case=wipe&utm_source=github&utm_medium=readme&utm_campaign=compare&utm_content=wipe) | [![Product Motion launch clip](nightfall.png)](https://teruns.com/motion?case=nightfall&utm_source=github&utm_medium=readme&utm_campaign=motion&utm_content=nightfall) |
+| [Try a slider reveal](https://teruns.com/before-after?case=wipe&utm_source=github&utm_medium=readme&utm_campaign=compare&utm_content=wipe) · [Watch the export](before-after.mp4) | [Try Product Motion](https://teruns.com/motion?case=nightfall&utm_source=github&utm_medium=readme&utm_campaign=motion&utm_content=nightfall) · [Watch the export](teruns-motion.mp4) |
+
+[**Resize a product photo for three channels →**](https://teruns.com/photo-resizer?case=cover&utm_source=github&utm_medium=readme&utm_campaign=resizer&utm_content=kit) Get three JPGs in one ZIP. No watermark, background upload or account.
+
+## Six editable examples
+
+| Use case | Settings to try | Start with this preset |
+| --- | --- | --- |
+| Show a retouch | Use two aligned product shots. Move the divider and save a cover. | [Slider](https://teruns.com/before-after?case=wipe&utm_source=github&utm_medium=readme&utm_campaign=compare&utm_content=wipe) |
+| Compare packaging | Choose the old and new boxes, label them and keep the entire product in frame. | [Side by side](https://teruns.com/before-after?case=paired&utm_source=github&utm_medium=readme&utm_campaign=compare&utm_content=paired) · [PNG](paired.png) |
+| Reveal a new finish | Select two close-ups in the same light, use a short caption and save a silent clip. | [Vertical reveal](https://teruns.com/before-after?case=vertical&utm_source=github&utm_medium=readme&utm_campaign=compare&utm_content=vertical) |
+| Product listing | Fit the whole item on a 2000 × 2000 canvas. A margin adds space around the photo. | [Square](https://teruns.com/photo-resizer?case=cover&utm_source=github&utm_medium=readme&utm_campaign=resizer&utm_content=cover) |
+| Social post | Test a 1080 × 1350 crop and check the edges before saving. | [Portrait](https://teruns.com/photo-resizer?case=feed&utm_source=github&utm_medium=readme&utm_campaign=resizer&utm_content=feed) |
+| Story cover | Use a 1080 × 1920 canvas with a brand color and space for captions. | [Story](https://teruns.com/photo-resizer?case=story&utm_source=github&utm_medium=readme&utm_campaign=resizer&utm_content=story) |
+
+The comparison demo pairs a Teruns product photo with an AI-generated white-background version. For your own comparisons, replace both photos. The resizer does not remove backgrounds. [See how the white-background version was made](https://teruns.com/skills/amazon-main-image?utm_source=github&utm_medium=readme&utm_campaign=listing_studio&utm_content=white_bottle).
+
+### Install a free editor
+
+```sh
+npx skills add Haihe2026/awesome-product-visuals --skill before-after-video
+npx skills add Haihe2026/awesome-product-visuals --skill product-photo-resizer
+```
+
+Or download [comparison editor](https://raw.githubusercontent.com/Haihe2026/awesome-product-visuals/main/skills/before-after-video/editor.html) or [resizer](https://raw.githubusercontent.com/Haihe2026/awesome-product-visuals/main/skills/product-photo-resizer/editor.html) and open the HTML file locally. If you see source text, save the page as an HTML file. [Third-party notices](THIRD-PARTY-NOTICES.md) cover the Skillry layout adaptation.
+
+## Product Motion by Teruns
 
 Turn one product photo and three short lines into an eight-second launch clip. The free editor renders a silent 720p video and a PNG cover in your browser. No account or image upload is needed.
 
