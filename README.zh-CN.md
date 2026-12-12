@@ -1,0 +1,9 @@
+# Teruns 商品发布动效
+
+一张商品图配三句文案，制作 8 秒无声短片。免费版可以导出 720p 视频和 PNG 封面，照片保留在浏览器本地。
+
+[横屏产品发布](https://teruns.com/motion?case=nightfall&utm_source=github&utm_medium=readme_zh&utm_campaign=motion&utm_content=landscape) · [竖屏短视频](https://teruns.com/motion?case=reel&utm_source=github&utm_medium=readme_zh&utm_campaign=motion&utm_content=reel) · [方形展示](https://teruns.com/motion?case=square&utm_source=github&utm_medium=readme_zh&utm_campaign=motion&utm_content=square) · [下载实际导出的样片](teruns-motion.mp4)
+
+在支持 skills CLI 的环境中运行 `npx skills add Haihe2026/awesome-product-visuals --skill product-motion`，随后可以请助手「用我的水瓶照片做一条竖版新品短片，给我一个可修改的本地文件」。也可以下载本仓库，直接打开 skills/product-motion/editor.html。
+
+选图后检查主体居中和文字，点击 Export video 并保持当前窗口可见。浏览器支持的录制编码会决定输出 MP4 或 WebM。免费模板为 Nightfall，三种画幅均可使用。需要更多设计和 1080p 可选 [Studio](https://teruns.com/checkout?ref=product-motion&plan=motion_studio_v1&utm_source=github&utm_medium=readme_zh&utm_campaign=motion&utm_content=studio)，通过 Stripe 或 PayPal 一次性美元付款。
