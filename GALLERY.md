@@ -40,6 +40,8 @@ The first six loops are procedural animations made by Teruns. The two editor dem
 
 ## Explore other creators
 
+[See the latest image and video picks](https://teruns.com/gallery?tab=sources&q=Latest&utm_source=github&utm_medium=gallery_readme&utm_campaign=gallery&utm_content=latest-picks). Follow the link to the creator’s work, or open a related Teruns sample in the free editor. Samples are separate from the original works.
+
 [Browse the creator index](https://teruns.com/gallery?tab=sources&utm_source=github&utm_medium=gallery_readme&utm_campaign=gallery&utm_content=sources) by topic, model or creator. Open the source post to see the work in its original context. Some links require an X account.
 
 | Explore | Start here |

@@ -6,7 +6,7 @@ Browse [16 AI images and 8 short films](https://teruns.com/gallery?utm_source=gi
 | --- | --- | --- | --- |
 | [![Sunrise on Mercury](https://teruns.com/gallery/sunrise-on-mercury.jpg)](https://teruns.com/gallery/sunrise-on-mercury?utm_source=github&utm_medium=readme&utm_campaign=gallery&utm_content=sunrise-on-mercury) | [![Solar Veil](https://teruns.com/gallery/solar-veil.jpg)](https://teruns.com/gallery/solar-veil?utm_source=github&utm_medium=readme&utm_campaign=gallery&utm_content=solar-veil) | [![A Garden in Bloom](https://teruns.com/gallery/garden-in-bloom.webp)](https://teruns.com/gallery/garden-in-bloom?utm_source=github&utm_medium=readme&utm_campaign=gallery&utm_content=garden-in-bloom) | [![Signal Press](https://teruns.com/gallery/signal-press.jpg)](https://teruns.com/gallery/signal-press?utm_source=github&utm_medium=readme&utm_campaign=gallery&utm_content=signal-press) |
 
-[All 24 examples and credits](GALLERY.md) · [Explore the AI image and video index](https://teruns.com/gallery?tab=sources&utm_source=github&utm_medium=readme&utm_campaign=gallery&utm_content=sources) · [Offline editors](https://github.com/Haihe2026/awesome-product-visuals/releases/tag/v1.0.0)
+[All 24 examples and credits](GALLERY.md) · [Latest creator picks](https://teruns.com/gallery?tab=sources&q=Latest&utm_source=github&utm_medium=readme&utm_campaign=gallery&utm_content=latest-picks) · [All image and video references](https://teruns.com/gallery?tab=sources&utm_source=github&utm_medium=readme&utm_campaign=gallery&utm_content=sources) · [Offline editors](https://github.com/Haihe2026/awesome-product-visuals/releases/tag/v1.0.0)
 
 ## Three free tools
 

@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | [![Sunrise on Mercury](https://teruns.com/gallery/sunrise-on-mercury.jpg)](https://teruns.com/gallery/sunrise-on-mercury?utm_source=github&utm_medium=readme_zh&utm_campaign=gallery&utm_content=sunrise-on-mercury) | [![Solar Veil](https://teruns.com/gallery/solar-veil.jpg)](https://teruns.com/gallery/solar-veil?utm_source=github&utm_medium=readme_zh&utm_campaign=gallery&utm_content=solar-veil) | [![A Garden in Bloom](https://teruns.com/gallery/garden-in-bloom.webp)](https://teruns.com/gallery/garden-in-bloom?utm_source=github&utm_medium=readme_zh&utm_campaign=gallery&utm_content=garden-in-bloom) | [![Signal Press](https://teruns.com/gallery/signal-press.jpg)](https://teruns.com/gallery/signal-press?utm_source=github&utm_medium=readme_zh&utm_campaign=gallery&utm_content=signal-press) |
 
-[24 件作品及来源](GALLERY.md) · [按模型查找图片与视频原帖](https://teruns.com/gallery?tab=sources&utm_source=github&utm_medium=readme_zh&utm_campaign=gallery&utm_content=sources) · [免费离线工具包](https://github.com/Haihe2026/awesome-product-visuals/releases/tag/v1.0.0)
+[24 件作品及来源](GALLERY.md) · [最新图片与视频精选](https://teruns.com/gallery?tab=sources&q=Latest&utm_source=github&utm_medium=readme_zh&utm_campaign=gallery&utm_content=latest-picks) · [按模型查找原帖](https://teruns.com/gallery?tab=sources&utm_source=github&utm_medium=readme_zh&utm_campaign=gallery&utm_content=sources) · [免费离线工具包](https://github.com/Haihe2026/awesome-product-visuals/releases/tag/v1.0.0)
 
 ## 免费创作工具
 
