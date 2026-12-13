@@ -1,6 +1,18 @@
-# Teruns · AI images, motion and free creative tools
+# Teruns · Free 8-second video makers
 
-Browse [16 AI images and 8 short films](https://teruns.com/gallery?utm_source=github&utm_medium=readme&utm_campaign=gallery&utm_content=gallery). Copy a prompt, try an image in the motion editor or start with a photo of your own. [简体中文](README.zh-CN.md)
+Open a demo, replace the image and export a silent 720p clip for free. No sign-up. Your files stay in your browser. [简体中文](README.zh-CN.md)
+
+| **Before & After** | **Screenshot Launch** | **Logo Animation** |
+| :---: | :---: | :---: |
+| [![A living room before and after furnishing](room-reveal.png)](https://teruns.com/before-after-studio?utm_source=github&utm_medium=readme&utm_campaign=before-after-studio&utm_content=before-after-studio) | [![The fictional Slate product dashboard](screenshot-launch.png)](https://teruns.com/screenshot-launch?utm_source=github&utm_medium=readme&utm_campaign=screenshot_launch&utm_content=screenshot-launch) | [![The Forma mark with animated orbits](logo-animation.png)](https://teruns.com/logo-animation?utm_source=github&utm_medium=readme&utm_campaign=logo-animation&utm_content=logo-animation) |
+| **[Compare two images](https://teruns.com/before-after-studio?utm_source=github&utm_medium=readme&utm_campaign=before-after-studio&utm_content=before-after-studio)** | **[Animate screenshots](https://teruns.com/screenshot-launch?utm_source=github&utm_medium=readme&utm_campaign=screenshot_launch&utm_content=screenshot-launch)** | **[Animate a logo](https://teruns.com/logo-animation?utm_source=github&utm_medium=readme&utm_campaign=logo-animation&utm_content=logo-animation)** |
+| [Watch demo](room-reveal.mp4) | [Watch demo](screenshot-launch.mp4) | [Watch demo](logo-animation.mp4) |
+
+Compare photos or stills from a clip, show a launch in one to three screenshots, or add a brand name to a transparent PNG logo.
+
+## Find a starting point
+
+Browse [16 AI images and 8 short films](https://teruns.com/gallery?utm_source=github&utm_medium=readme&utm_campaign=gallery&utm_content=gallery). Copy a prompt, try an image in the motion editor or start with a photo of your own.
 
 | [Sunrise on Mercury](https://teruns.com/gallery/sunrise-on-mercury?utm_source=github&utm_medium=readme&utm_campaign=gallery&utm_content=sunrise-on-mercury) | [Solar Veil](https://teruns.com/gallery/solar-veil?utm_source=github&utm_medium=readme&utm_campaign=gallery&utm_content=solar-veil) | [A Garden in Bloom](https://teruns.com/gallery/garden-in-bloom?utm_source=github&utm_medium=readme&utm_campaign=gallery&utm_content=garden-in-bloom) | [Signal Press](https://teruns.com/gallery/signal-press?utm_source=github&utm_medium=readme&utm_campaign=gallery&utm_content=signal-press) |
 | --- | --- | --- | --- |
@@ -10,15 +22,11 @@ Browse [16 AI images and 8 short films](https://teruns.com/gallery?utm_source=gi
 
 ## Make a before and after video
 
-[![A room before and after furnishing](room-reveal.png)](https://teruns.com/before-after-studio?utm_source=github&utm_medium=readme&utm_campaign=before-after-studio&utm_content=before-after-studio)
-
 [Watch the 8-second reveal](room-reveal.mp4) · [Make a comparison](https://teruns.com/before-after-studio?utm_source=github&utm_medium=readme&utm_campaign=before-after-studio&utm_content=before-after-studio) · [Animate a logo](https://teruns.com/logo-animation?utm_source=github&utm_medium=readme&utm_campaign=logo-animation&utm_content=logo-animation) · [Show a product](https://teruns.com/product-showcase?utm_source=github&utm_medium=readme&utm_campaign=product-showcase&utm_content=product-showcase)
 
 Use two photos or pick still frames from your own clips. Reframe each side, drag the divider and export a free PNG or silent 720p video. Your files stay in the browser. Room illustrations by Teruns.
 
 ## Turn screenshots into a launch video
-
-[![Fictional Slate dashboard in the Spotlight layout](screenshot-launch.png)](https://teruns.com/screenshot-launch?utm_source=github&utm_medium=readme&utm_campaign=screenshot_launch&utm_content=screenshot-launch)
 
 [Watch the 8-second demo](screenshot-launch.mp4) · [Try your screenshots](https://teruns.com/screenshot-launch?utm_source=github&utm_medium=readme&utm_campaign=screenshot_launch&utm_content=screenshot-launch) · [Animate a headline](https://teruns.com/kinetic-title?utm_source=github&utm_medium=readme&utm_campaign=cover_motion&utm_content=kinetic-title) · [All creator tools](https://teruns.com/creator-tools?utm_source=github&utm_medium=readme&utm_campaign=creator_tools&utm_content=directory)
 

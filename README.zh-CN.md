@@ -1,4 +1,16 @@
-# Teruns · AI 生图、创意短片和免费工具
+# Teruns · 免费制作 8 秒短片
+
+打开示例，换成自己的图片，直接导出 720p 无声视频。免费版无需登录，素材保留在浏览器中。 [English](README.md)
+
+| **双图对比** | **软件发布视频** | **标志动画** |
+| :---: | :---: | :---: |
+| [![同一间客厅布置前后的对比](room-reveal.png)](https://teruns.com/before-after-studio?utm_source=github&utm_medium=readme_zh&utm_campaign=before-after-studio&utm_content=before-after-studio) | [![虚构的 Slate 软件界面](screenshot-launch.png)](https://teruns.com/screenshot-launch?utm_source=github&utm_medium=readme_zh&utm_campaign=screenshot_launch&utm_content=screenshot-launch) | [![围绕 Forma 标志的轨道动画](logo-animation.png)](https://teruns.com/logo-animation?utm_source=github&utm_medium=readme_zh&utm_campaign=logo-animation&utm_content=logo-animation) |
+| **[试做双图对比](https://teruns.com/before-after-studio?utm_source=github&utm_medium=readme_zh&utm_campaign=before-after-studio&utm_content=before-after-studio)** | **[试做发布视频](https://teruns.com/screenshot-launch?utm_source=github&utm_medium=readme_zh&utm_campaign=screenshot_launch&utm_content=screenshot-launch)** | **[试做标志动画](https://teruns.com/logo-animation?utm_source=github&utm_medium=readme_zh&utm_campaign=logo-animation&utm_content=logo-animation)** |
+| [看样片](room-reveal.mp4) | [看样片](screenshot-launch.mp4) | [看样片](logo-animation.mp4) |
+
+两张图片可以分别调整构图，也可以从视频中选取静帧。软件发布视频支持 1 至 3 张截图。标志动画可使用透明 PNG 和自定义品牌名。
+
+## 找创作灵感
 
 打开[图片与视频案例库](https://teruns.com/gallery?utm_source=github&utm_medium=readme_zh&utm_campaign=gallery&utm_content=gallery)，查看 16 张 AI 图片和 8 条短片。可以复制创作提示词，直接用案例图片试做短片，也可以换成自己的照片。[English](README.md)
 
@@ -10,15 +22,11 @@
 
 ## 用两张图做前后对比视频
 
-[![同一间房布置前后的原创示例](room-reveal.png)](https://teruns.com/before-after-studio?utm_source=github&utm_medium=readme_zh&utm_campaign=before-after-studio&utm_content=before-after-studio)
-
 [看 8 秒样片](room-reveal.mp4) · [试做对比](https://teruns.com/before-after-studio?utm_source=github&utm_medium=readme_zh&utm_campaign=before-after-studio&utm_content=before-after-studio) · [标志动画](https://teruns.com/logo-animation?utm_source=github&utm_medium=readme_zh&utm_campaign=logo-animation&utm_content=logo-animation) · [产品展示](https://teruns.com/product-showcase?utm_source=github&utm_medium=readme_zh&utm_campaign=product-showcase&utm_content=product-showcase)
 
 用两张图片，或从自己的视频中截取静帧。可分别调整构图，拖动分界线预览，免费导出 PNG 或 720p 无声视频。素材保留在浏览器中。房间插画为 Teruns 原创。
 
 ## 用截图做发布视频
-
-[![Slate 发布视频中的虚构项目面板](screenshot-launch.png)](https://teruns.com/screenshot-launch?utm_source=github&utm_medium=readme_zh&utm_campaign=screenshot_launch&utm_content=screenshot-launch)
 
 [观看 8 秒成片](screenshot-launch.mp4) · [用我的截图试做](https://teruns.com/screenshot-launch?utm_source=github&utm_medium=readme_zh&utm_campaign=screenshot_launch&utm_content=screenshot-launch) · [制作动态标题](https://teruns.com/kinetic-title?utm_source=github&utm_medium=readme_zh&utm_campaign=cover_motion&utm_content=kinetic-title) · [浏览全部场景](https://teruns.com/creator-tools?utm_source=github&utm_medium=readme_zh&utm_campaign=creator_tools&utm_content=directory)
 
