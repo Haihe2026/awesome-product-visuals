@@ -8,6 +8,14 @@
 
 [24 件作品及来源](GALLERY.md) · [最新图片与视频精选](https://teruns.com/gallery?tab=sources&q=Latest&utm_source=github&utm_medium=readme_zh&utm_campaign=gallery&utm_content=latest-picks) · [按模型查找原帖](https://teruns.com/gallery?tab=sources&utm_source=github&utm_medium=readme_zh&utm_campaign=gallery&utm_content=sources) · [免费离线工具包](https://github.com/Haihe2026/awesome-product-visuals/releases/tag/v1.0.0)
 
+## 用两张图做前后对比视频
+
+[![同一间房布置前后的原创示例](room-reveal.png)](https://teruns.com/before-after-studio?utm_source=github&utm_medium=readme_zh&utm_campaign=before-after-studio&utm_content=before-after-studio)
+
+[看 8 秒样片](room-reveal.mp4) · [试做对比](https://teruns.com/before-after-studio?utm_source=github&utm_medium=readme_zh&utm_campaign=before-after-studio&utm_content=before-after-studio) · [标志动画](https://teruns.com/logo-animation?utm_source=github&utm_medium=readme_zh&utm_campaign=logo-animation&utm_content=logo-animation) · [产品展示](https://teruns.com/product-showcase?utm_source=github&utm_medium=readme_zh&utm_campaign=product-showcase&utm_content=product-showcase)
+
+用两张图片，或从自己的视频中截取静帧。可分别调整构图，拖动分界线预览，免费导出 PNG 或 720p 无声视频。素材保留在浏览器中。房间插画为 Teruns 原创。
+
 ## 用截图做发布视频
 
 [![Slate 发布视频中的虚构项目面板](screenshot-launch.png)](https://teruns.com/screenshot-launch?utm_source=github&utm_medium=readme_zh&utm_campaign=screenshot_launch&utm_content=screenshot-launch)

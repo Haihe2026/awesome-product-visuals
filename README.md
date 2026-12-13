@@ -8,6 +8,14 @@ Browse [16 AI images and 8 short films](https://teruns.com/gallery?utm_source=gi
 
 [All 24 examples and credits](GALLERY.md) · [Latest creator picks](https://teruns.com/gallery?tab=sources&q=Latest&utm_source=github&utm_medium=readme&utm_campaign=gallery&utm_content=latest-picks) · [All image and video references](https://teruns.com/gallery?tab=sources&utm_source=github&utm_medium=readme&utm_campaign=gallery&utm_content=sources) · [Offline editors](https://github.com/Haihe2026/awesome-product-visuals/releases/tag/v1.0.0)
 
+## Make a before and after video
+
+[![A room before and after furnishing](room-reveal.png)](https://teruns.com/before-after-studio?utm_source=github&utm_medium=readme&utm_campaign=before-after-studio&utm_content=before-after-studio)
+
+[Watch the 8-second reveal](room-reveal.mp4) · [Make a comparison](https://teruns.com/before-after-studio?utm_source=github&utm_medium=readme&utm_campaign=before-after-studio&utm_content=before-after-studio) · [Animate a logo](https://teruns.com/logo-animation?utm_source=github&utm_medium=readme&utm_campaign=logo-animation&utm_content=logo-animation) · [Show a product](https://teruns.com/product-showcase?utm_source=github&utm_medium=readme&utm_campaign=product-showcase&utm_content=product-showcase)
+
+Use two photos or pick still frames from your own clips. Reframe each side, drag the divider and export a free PNG or silent 720p video. Your files stay in the browser. Room illustrations by Teruns.
+
 ## Turn screenshots into a launch video
 
 [![Fictional Slate dashboard in the Spotlight layout](screenshot-launch.png)](https://teruns.com/screenshot-launch?utm_source=github&utm_medium=readme&utm_campaign=screenshot_launch&utm_content=screenshot-launch)

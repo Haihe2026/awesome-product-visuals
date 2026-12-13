@@ -2,6 +2,14 @@
 
 Pick a study to watch, download or use as the starting point for a short video. The prompts and motion briefs are new interpretations by Teruns. The source links identify the creators of the featured images.
 
+## Make a before and after video
+
+[Watch the 8-second reveal](room-reveal.mp4) · [Make a comparison](https://teruns.com/before-after-studio?utm_source=github&utm_medium=gallery_readme&utm_campaign=before-after-studio&utm_content=before-after-studio) · [Animate a logo](https://teruns.com/logo-animation?utm_source=github&utm_medium=gallery_readme&utm_campaign=logo-animation&utm_content=logo-animation) · [Show a product](https://teruns.com/product-showcase?utm_source=github&utm_medium=gallery_readme&utm_campaign=product-showcase&utm_content=product-showcase)
+
+Use two photos or pick still frames from your own clips. Reframe each side, drag the divider and export a free PNG or silent 720p video. Your files stay in the browser. Room illustrations by Teruns.
+
+[Animate data](https://teruns.com/animated-charts?utm_source=github&utm_medium=gallery_readme&utm_campaign=animated-charts&utm_content=animated-charts) · [Arrange three panels](https://teruns.com/comic-storyboard?utm_source=github&utm_medium=gallery_readme&utm_campaign=comic-storyboard&utm_content=comic-storyboard) · [Spin a textured cube](https://teruns.com/interactive-3d?utm_source=github&utm_medium=gallery_readme&utm_campaign=interactive-3d&utm_content=interactive-3d) · [Make a square avatar](https://teruns.com/ai-portrait?utm_source=github&utm_medium=gallery_readme&utm_campaign=ai-portrait&utm_content=ai-portrait)
+
 ## Launch a project from screenshots
 
 [Watch the 8-second Slate demo](screenshot-launch.mp4) · [Edit the launch video](https://teruns.com/screenshot-launch?utm_source=github&utm_medium=gallery_readme&utm_campaign=screenshot_launch&utm_content=screenshot-launch) · [Make a title sequence](https://teruns.com/kinetic-title?utm_source=github&utm_medium=gallery_readme&utm_campaign=cover_motion&utm_content=kinetic-title)
