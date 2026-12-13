@@ -23,3 +23,5 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+The fictional Slate dashboard and the launch video are Teruns examples. The web editor uses color palettes from [Skillry’s MIT-licensed theme module](https://github.com/yihui-dev/skillry-skills/blob/78be5403a3baf1208bd75c198beba09217611acd/skills/bs-creatormotion-comparison-paired-swap/scripts/themes.mjs). The [upstream license](https://github.com/yihui-dev/skillry-skills/blob/78be5403a3baf1208bd75c198beba09217611acd/LICENSE) is also included with the editor.

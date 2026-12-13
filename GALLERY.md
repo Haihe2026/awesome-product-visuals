@@ -2,6 +2,12 @@
 
 Pick a study to watch, download or use as the starting point for a short video. The prompts and motion briefs are new interpretations by Teruns. The source links identify the creators of the featured images.
 
+## Launch a project from screenshots
+
+[Watch the 8-second Slate demo](screenshot-launch.mp4) · [Edit the launch video](https://teruns.com/screenshot-launch?utm_source=github&utm_medium=gallery_readme&utm_campaign=screenshot_launch&utm_content=screenshot-launch) · [Make a title sequence](https://teruns.com/kinetic-title?utm_source=github&utm_medium=gallery_readme&utm_campaign=cover_motion&utm_content=kinetic-title)
+
+The dashboard in this demo is fictional. Pick one to three screenshots and change the product name, tagline and final URL. Save a PNG or export a silent 720p clip with the free Spotlight layout. Files stay in your browser.
+
 ## AI images
 
 | Open in Teruns | Model | Theme | Credit and license |

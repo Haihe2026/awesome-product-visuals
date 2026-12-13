@@ -8,6 +8,14 @@ Browse [16 AI images and 8 short films](https://teruns.com/gallery?utm_source=gi
 
 [All 24 examples and credits](GALLERY.md) · [Latest creator picks](https://teruns.com/gallery?tab=sources&q=Latest&utm_source=github&utm_medium=readme&utm_campaign=gallery&utm_content=latest-picks) · [All image and video references](https://teruns.com/gallery?tab=sources&utm_source=github&utm_medium=readme&utm_campaign=gallery&utm_content=sources) · [Offline editors](https://github.com/Haihe2026/awesome-product-visuals/releases/tag/v1.0.0)
 
+## Turn screenshots into a launch video
+
+[![Fictional Slate dashboard in the Spotlight layout](screenshot-launch.png)](https://teruns.com/screenshot-launch?utm_source=github&utm_medium=readme&utm_campaign=screenshot_launch&utm_content=screenshot-launch)
+
+[Watch the 8-second demo](screenshot-launch.mp4) · [Try your screenshots](https://teruns.com/screenshot-launch?utm_source=github&utm_medium=readme&utm_campaign=screenshot_launch&utm_content=screenshot-launch) · [Animate a headline](https://teruns.com/kinetic-title?utm_source=github&utm_medium=readme&utm_campaign=cover_motion&utm_content=kinetic-title) · [All creator tools](https://teruns.com/creator-tools?utm_source=github&utm_medium=readme&utm_campaign=creator_tools&utm_content=directory)
+
+Choose one to three screenshots, then add a product name, tagline and closing URL. Spotlight exports free PNGs and silent 720p videos. Your screenshots stay in the browser. Studio adds 1080p, extra layouts and batch export.
+
 ## Three free tools
 
 Make a video, compare two frames or resize a photo. All three editors work in your browser without sign-up.

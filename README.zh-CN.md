@@ -8,6 +8,14 @@
 
 [24 件作品及来源](GALLERY.md) · [最新图片与视频精选](https://teruns.com/gallery?tab=sources&q=Latest&utm_source=github&utm_medium=readme_zh&utm_campaign=gallery&utm_content=latest-picks) · [按模型查找原帖](https://teruns.com/gallery?tab=sources&utm_source=github&utm_medium=readme_zh&utm_campaign=gallery&utm_content=sources) · [免费离线工具包](https://github.com/Haihe2026/awesome-product-visuals/releases/tag/v1.0.0)
 
+## 用截图做发布视频
+
+[![Slate 发布视频中的虚构项目面板](screenshot-launch.png)](https://teruns.com/screenshot-launch?utm_source=github&utm_medium=readme_zh&utm_campaign=screenshot_launch&utm_content=screenshot-launch)
+
+[观看 8 秒成片](screenshot-launch.mp4) · [用我的截图试做](https://teruns.com/screenshot-launch?utm_source=github&utm_medium=readme_zh&utm_campaign=screenshot_launch&utm_content=screenshot-launch) · [制作动态标题](https://teruns.com/kinetic-title?utm_source=github&utm_medium=readme_zh&utm_campaign=cover_motion&utm_content=kinetic-title) · [浏览全部场景](https://teruns.com/creator-tools?utm_source=github&utm_medium=readme_zh&utm_campaign=creator_tools&utm_content=directory)
+
+选择 1 至 3 张界面截图，填写产品名、短介绍和片尾网址。Spotlight 模板可免费导出 PNG 和 720p 无声短片。截图只在浏览器内处理。1080p、更多布局和批量导出需要 Studio。
+
 ## 免费创作工具
 
 | 想做什么 | 打开案例 |
