@@ -2,6 +2,8 @@
 
 打开示例，换成自己的图片，直接导出 720p 无声视频。免费版无需登录，素材保留在浏览器中。 [English](README.md)
 
+**做房间改造对比，窗框总在跳？** [直接动手对齐](https://teruns.com/before-after-studio?lesson=zoom&utm_source=github&utm_medium=readme_zh&utm_campaign=before-after-studio&utm_content=before-after-studio) · [三个取景练习](room-reveal/README.zh-CN.md) · [免费下载两张原图和成片](https://github.com/Haihe2026/awesome-product-visuals/releases/download/room-reveal-v1.0.0/Teruns-Room-Reveal-v1.0.0.zip)
+
 | **双图对比** | **软件发布视频** | **标志动画** |
 | :---: | :---: | :---: |
 | [![同一间客厅布置前后的对比](room-reveal.png)](https://teruns.com/before-after-studio?utm_source=github&utm_medium=readme_zh&utm_campaign=before-after-studio&utm_content=before-after-studio) | [![虚构的 Slate 软件界面](screenshot-launch.png)](https://teruns.com/screenshot-launch?utm_source=github&utm_medium=readme_zh&utm_campaign=screenshot_launch&utm_content=screenshot-launch) | [![围绕 Forma 标志的轨道动画](logo-animation.png)](https://teruns.com/logo-animation?utm_source=github&utm_medium=readme_zh&utm_campaign=logo-animation&utm_content=logo-animation) |

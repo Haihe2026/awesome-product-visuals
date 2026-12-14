@@ -4,6 +4,8 @@ Pick a study to watch, download or use as the starting point for a short video. 
 
 ## Make a before and after video
 
+Line up the window in a room makeover. [Try three framing exercises](room-reveal/) or [download both room illustrations, settings and the finished video](https://github.com/Haihe2026/awesome-product-visuals/releases/download/room-reveal-v1.0.0/Teruns-Room-Reveal-v1.0.0.zip).
+
 [Watch the 8-second reveal](room-reveal.mp4) · [Make a comparison](https://teruns.com/before-after-studio?utm_source=github&utm_medium=gallery_readme&utm_campaign=before-after-studio&utm_content=before-after-studio) · [Animate a logo](https://teruns.com/logo-animation?utm_source=github&utm_medium=gallery_readme&utm_campaign=logo-animation&utm_content=logo-animation) · [Show a product](https://teruns.com/product-showcase?utm_source=github&utm_medium=gallery_readme&utm_campaign=product-showcase&utm_content=product-showcase)
 
 Use two photos or pick still frames from your own clips. Reframe each side, drag the divider and export a free PNG or silent 720p video. Your files stay in the browser. Room illustrations by Teruns.

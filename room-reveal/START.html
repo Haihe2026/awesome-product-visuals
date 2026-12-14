@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Room Reveal · Teruns</title>
+<style>
+*{box-sizing:border-box}body{background:#f6f7f1;color:#122923;font:17px/1.5 system-ui,sans-serif;margin:auto;padding:20px;width:min(850px,100%)}header,nav{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}h1{letter-spacing:-.04em;line-height:1.1;font-size:clamp(28px,5vw,44px);margin:.8em 0 .35em}b,a{color:#105441}p{margin:.3em 0 1.2em}#scene{position:relative;aspect-ratio:16/9;overflow:hidden;border-radius:14px;background:#fff}img,video{display:block;width:100%}#after{position:absolute;inset:0;clip-path:inset(0 0 0 var(--x,50%))}#bar{position:absolute;inset:0 auto 0 var(--x,50%);border-left:3px solid white}label{display:flex;gap:14px;align-items:center;font-weight:600}input{width:0;flex:1;accent-color:#17624a;height:42px}nav{margin:16px 0 26px}nav a{background:#15533e;border-radius:10px;padding:12px;color:white;text-decoration:none;flex:1;text-align:center}summary{font-weight:600;cursor:pointer;padding:10px 0}small{display:block;margin-top:24px}button{color:#105441;border:1px solid #bed2c7;border-radius:8px;padding:5px 10px;background:none;cursor:pointer}
+</style></head>
+<body>
+<header><b>Teruns / Room Reveal</b><button type="button" id="lang">中文</button></header>
+<h1 data-zh="换了家具，窗框怎么保持不动？">Keep the window still.</h1>
+<p data-zh="拖动滑块查看对齐的两张插画。再联网打开下方三个练习，试试纠正不同的错位。">Drag the slider. The windowsill stays put as the furniture changes. Try the three online lessons below to fix a jumpy reveal.</p>
+<div id="scene"><img src="before.png" alt="Empty living room"><img id="after" src="after.png" alt="Furnished living room"><div id="bar"></div></div>
+<label><span data-zh="改造前">Before</span><input id="divider" type="range" aria-label="Reveal" value="50" min="0" max="100"><span data-zh="改造后">After</span></label>
+<nav><a data-zh="1 · 缩放" href="https://teruns.com/before-after-studio?lesson=zoom&amp;utm_source=offline&amp;utm_medium=kit&amp;utm_campaign=before-after-studio&amp;utm_content=before-after-studio">1 · Zoom</a><a data-zh="2 · 左右" href="https://teruns.com/before-after-studio?lesson=pan&amp;utm_source=offline&amp;utm_medium=kit&amp;utm_campaign=before-after-studio&amp;utm_content=before-after-studio">2 · Horizontal</a><a data-zh="3 · 上下" href="https://teruns.com/before-after-studio?lesson=rise&amp;utm_source=offline&amp;utm_medium=kit&amp;utm_campaign=before-after-studio&amp;utm_content=before-after-studio">3 · Vertical</a></nav>
+<details><summary data-zh="看 8 秒成片（离线）">Watch the 8-second result offline</summary><video controls playsinline preload="none" src="room-reveal.mp4"></video></details>
+<small data-zh="从同一机位拍摄两张照片。打开练习，点 Try my photos 换成自己的照片，免费导出 720p 视频。插画署名见 REUSE.md。">Take two photos from the same spot. Open a lesson and choose Try my photos for a free 720p export. See REUSE.md for credits.</small>
+<script>
+const slider=document.getElementById('divider');
+slider.oninput=()=>document.getElementById('scene').style.setProperty('--x',slider.value+'%');
+slider.oninput();
+const toggle=document.getElementById('lang');
+toggle.onclick=()=>{const zh=document.documentElement.lang==='en';document.documentElement.lang=zh?'zh-CN':'en';document.querySelectorAll('[data-zh]').forEach(el=>{el.dataset.en??=el.textContent;el.textContent=zh?el.dataset.zh:el.dataset.en});toggle.textContent=zh?'English':'中文'};
+</script></body></html>

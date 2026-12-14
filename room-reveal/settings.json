@@ -1,0 +1,88 @@
+{
+  "tool": "before-after-studio",
+  "layout": "Slider",
+  "format": "16:9",
+  "seconds": 8,
+  "labels": [
+    "BEFORE",
+    "AFTER"
+  ],
+  "units": "percent",
+  "order": [
+    "Horizontal",
+    "Vertical",
+    "Zoom"
+  ],
+  "lessons": [
+    {
+      "id": "zoom",
+      "divider": 15,
+      "before": [
+        50,
+        50,
+        100
+      ],
+      "afterStart": [
+        50,
+        50,
+        110
+      ],
+      "afterAligned": [
+        50,
+        50,
+        100
+      ]
+    },
+    {
+      "id": "pan",
+      "divider": 14,
+      "before": [
+        50,
+        50,
+        115
+      ],
+      "afterStart": [
+        10,
+        50,
+        115
+      ],
+      "afterAligned": [
+        50,
+        50,
+        115
+      ]
+    },
+    {
+      "id": "rise",
+      "divider": 15,
+      "before": [
+        50,
+        50,
+        115
+      ],
+      "afterStart": [
+        50,
+        90,
+        115
+      ],
+      "afterAligned": [
+        50,
+        50,
+        115
+      ]
+    }
+  ],
+  "finishedClip": {
+    "divider": 50,
+    "before": [
+      50,
+      50,
+      100
+    ],
+    "after": [
+      50,
+      50,
+      100
+    ]
+  }
+}

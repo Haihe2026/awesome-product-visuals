@@ -2,6 +2,8 @@
 
 Open a demo, replace the image and export a silent 720p clip for free. No sign-up. Your files stay in your browser. [简体中文](README.zh-CN.md)
 
+**Does the window jump in your before and after video?** [Fix it in the editor](https://teruns.com/before-after-studio?lesson=zoom&utm_source=github&utm_medium=readme&utm_campaign=before-after-studio&utm_content=before-after-studio) · [3 room makeover exercises](room-reveal/) · [Free ZIP with both images and the video](https://github.com/Haihe2026/awesome-product-visuals/releases/download/room-reveal-v1.0.0/Teruns-Room-Reveal-v1.0.0.zip)
+
 | **Before & After** | **Screenshot Launch** | **Logo Animation** |
 | :---: | :---: | :---: |
 | [![A living room before and after furnishing](room-reveal.png)](https://teruns.com/before-after-studio?utm_source=github&utm_medium=readme&utm_campaign=before-after-studio&utm_content=before-after-studio) | [![The fictional Slate product dashboard](screenshot-launch.png)](https://teruns.com/screenshot-launch?utm_source=github&utm_medium=readme&utm_campaign=screenshot_launch&utm_content=screenshot-launch) | [![The Forma mark with animated orbits](logo-animation.png)](https://teruns.com/logo-animation?utm_source=github&utm_medium=readme&utm_campaign=logo-animation&utm_content=logo-animation) |
