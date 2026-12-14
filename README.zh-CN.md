@@ -6,7 +6,7 @@
 
 | **双图对比** | **软件发布视频** | **标志动画** |
 | :---: | :---: | :---: |
-| [![同一间客厅布置前后的对比](room-reveal.png)](https://teruns.com/before-after-studio?utm_source=github&utm_medium=readme_zh&utm_campaign=before-after-studio&utm_content=before-after-studio) | [![虚构的 Slate 软件界面](screenshot-launch.png)](https://teruns.com/screenshot-launch?utm_source=github&utm_medium=readme_zh&utm_campaign=screenshot_launch&utm_content=screenshot-launch) | [![围绕 Forma 标志的轨道动画](logo-animation.png)](https://teruns.com/logo-animation?utm_source=github&utm_medium=readme_zh&utm_campaign=logo-animation&utm_content=logo-animation) |
+| [![同一间客厅布置前后的对比](room-demo.gif)](https://teruns.com/before-after-studio?lesson=zoom&utm_source=github&utm_medium=readme_zh&utm_campaign=before-after-studio&utm_content=before-after-studio) | [![虚构的 Slate 软件界面](screenshot-launch.png)](https://teruns.com/screenshot-launch?utm_source=github&utm_medium=readme_zh&utm_campaign=screenshot_launch&utm_content=screenshot-launch) | [![围绕 Forma 标志的轨道动画](logo-animation.png)](https://teruns.com/logo-animation?utm_source=github&utm_medium=readme_zh&utm_campaign=logo-animation&utm_content=logo-animation) |
 | **[试做双图对比](https://teruns.com/before-after-studio?utm_source=github&utm_medium=readme_zh&utm_campaign=before-after-studio&utm_content=before-after-studio)** | **[试做发布视频](https://teruns.com/screenshot-launch?utm_source=github&utm_medium=readme_zh&utm_campaign=screenshot_launch&utm_content=screenshot-launch)** | **[试做标志动画](https://teruns.com/logo-animation?utm_source=github&utm_medium=readme_zh&utm_campaign=logo-animation&utm_content=logo-animation)** |
 | [看样片](room-reveal.mp4) | [看样片](screenshot-launch.mp4) | [看样片](logo-animation.mp4) |
 
