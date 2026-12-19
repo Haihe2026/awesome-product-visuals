@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Keep the export button in view · Teruns CSS demo</title>
+<style>
+* { box-sizing: border-box }
+body { margin:0; padding:18px; background:#eef2f7; font:15px/1.35 Arial,sans-serif; color:#102b38 }
+main { max-width:444px; margin:auto; border:1px solid #dce3e9; border-radius:16px; background:white; overflow:hidden }
+header, .toolbar, footer { display:flex; gap:12px; align-items:center; padding:0 20px }
+header { height:55px; border-bottom:1px solid #e5ebed; font-weight:700; letter-spacing:-.5px; font-size:17px }
+header b { display:grid; place-items:center; background:#113535; color:#95f6cc; height:26px; width:26px; border-radius:8px }
+header span { margin-left:auto; font-size:13px; color:#536678; letter-spacing:0; font-weight:400 }
+p { margin:18px 20px 0; color:#56697b; font-size:13px }
+.toolbar { height:60px; overflow:hidden }
+.title { font-size:21px; font-weight:700; white-space:nowrap; letter-spacing:-.6px; flex:1 }
+button { flex:none; color:white; background:#086552; padding:11px 14px; font-weight:bold; border:0; border-radius:9px; font-size:14px }
+.chart { margin:4px 20px 18px; height:67px; display:flex; align-items:end; gap:6px; background:repeating-linear-gradient(#edf0f2 0 1px,transparent 1px 22px) }
+i { flex:1; background:#84d9bc; border-radius:4px 4px 0 0 }
+i:last-child { background:#087762 }
+footer { height:48px; background:#f6f8fa; border-top:1px solid #e5ebed; font-size:13px; color:#475c6f }
+footer strong { color:#153b44; margin-left:auto }
+nav { text-align:center; padding:18px }
+a { color:#13594c; margin:0 8px }
+#fixed:target .title {
+  min-width:0;
+  overflow:hidden;
+  text-overflow:ellipsis;
+}
+</style>
+<main id="fixed">
+  <header><b aria-hidden="true">↗</b> Fieldnotes <span>Monthly report</span></header>
+  <p>TRAFFIC &nbsp; / &nbsp; DECEMBER</p>
+  <div class="toolbar">
+    <div class="title" title="Organic traffic by acquisition channel">Organic traffic by acquisition channel</div>
+    <button disabled>Export CSV</button>
+  </div>
+  <div class="chart" aria-hidden="true">
+    <i style="height:28%"></i><i style="height:41%"></i><i style="height:34%"></i><i style="height:57%"></i>
+    <i style="height:47%"></i><i style="height:72%"></i><i style="height:68%"></i><i style="height:55%"></i>
+    <i style="height:69%"></i><i style="height:84%"></i><i style="height:77%"></i><i style="height:98%"></i>
+  </div>
+  <footer>Visits <strong>12,486</strong></footer>
+</main>
+<nav aria-label="CSS states"><a href="#before">Before</a> · <a href="#fixed">After</a></nav>
+</html>

@@ -2,6 +2,8 @@
 
 Open a demo, replace the image and export a silent 720p clip for free. No sign-up. Your files stay in your browser. [简体中文](README.zh-CN.md)
 
+**Shipping a UI fix?** [Show before and after screenshots in a GitHub pull request](pr-screenshots/) with a copyable Markdown table, a CSS demo and one FFmpeg command for a README GIF.
+
 **Does the window jump in your before and after video?** [Fix it in the editor](https://teruns.com/before-after-studio?lesson=zoom&utm_source=github&utm_medium=readme&utm_campaign=before-after-studio&utm_content=before-after-studio) · [3 room makeover exercises](room-reveal/) · [Free ZIP with both images and the video](https://github.com/Haihe2026/awesome-product-visuals/releases/download/room-reveal-v1.0.0/Teruns-Room-Reveal-v1.0.0.zip)
 
 | **Before & After** | **Screenshot Launch** | **Logo Animation** |
