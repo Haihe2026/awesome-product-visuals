@@ -2,6 +2,8 @@
 
 打开示例，换成自己的图片，直接导出 720p 无声视频。免费版无需登录，素材保留在浏览器中。 [English](README.md)
 
+**同一碗拉面，开灯后会显得更热吗？** [拖动分界线试试看](https://teruns.com/playground/bowl?utm_source=github&utm_medium=visuals_zh)，或者[下载 20 组原图和离线播放器](https://github.com/Haihe2026/awesome-ai-motion-examples)。试试用五种转场对比光线、动作和取景。
+
 **刚修好一个界面问题？** [在 GitHub PR 里展示修改前后截图](pr-screenshots/README.zh-CN.md)。直接复制 Markdown 表格，试用 CSS 示例，或用一条 FFmpeg 命令制作 README 动图。
 
 **做房间改造对比，窗框总在跳？** [直接动手对齐](https://teruns.com/before-after-studio?lesson=zoom&utm_source=github&utm_medium=readme_zh&utm_campaign=before-after-studio&utm_content=before-after-studio) · [三个取景练习](room-reveal/README.zh-CN.md) · [免费下载两张原图和成片](https://github.com/Haihe2026/awesome-product-visuals/releases/download/room-reveal-v1.0.0/Teruns-Room-Reveal-v1.0.0.zip)

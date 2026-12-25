@@ -1,5 +1,7 @@
 # Visual studies · Teruns
 
+[Watch a whale at sunset and moonrise](https://teruns.com/playground/whale?effect=fade&utm_source=github&utm_medium=visual_gallery) · [Explore the Canvas transition collection](https://github.com/Haihe2026/awesome-ai-motion-examples)
+
 Pick a study to watch, download or use as the starting point for a short video. The prompts and motion briefs are new interpretations by Teruns. The source links identify the creators of the featured images.
 
 ## Make a before and after video
