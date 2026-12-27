@@ -2,7 +2,7 @@
 
 打开示例，换成自己的图片，直接导出 720p 无声视频。免费版无需登录，素材保留在浏览器中。 [English](README.md)
 
-**同一碗拉面，开灯后会显得更热吗？** [拖动分界线试试看](https://teruns.com/playground/bowl?utm_source=github&utm_medium=visuals_zh)，或者[下载 20 组原图和离线播放器](https://github.com/Haihe2026/awesome-ai-motion-examples)。试试用五种转场对比光线、动作和取景。
+**同一碗拉面，开灯后会显得更热吗？** [拖动分界线，看看蛋黄的变化](https://teruns.com/playground/bowl?effect=wipe&utm_source=github&utm_medium=visuals_zh&utm_campaign=before-after-studio&utm_content=bowl)。想用自己的照片试试？点 **Use my own photos**，选两张同角度拍的照片，再点 **Save video**。[查看全部场景和离线播放器](https://github.com/Haihe2026/awesome-ai-motion-examples)。
 
 **刚修好一个界面问题？** [在 GitHub PR 里展示修改前后截图](pr-screenshots/README.zh-CN.md)。直接复制 Markdown 表格，试用 CSS 示例，或用一条 FFmpeg 命令制作 README 动图。
 
