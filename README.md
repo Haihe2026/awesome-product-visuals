@@ -2,6 +2,10 @@
 
 Open a demo, replace the image and export a silent 720p clip for free. No sign-up. Your files stay in your browser. [简体中文](README.zh-CN.md)
 
+**Can you spot the cat before the desk clears?** [Try the slider with both pictures loaded](https://teruns.com/before-after-studio?sample=desk&utm_source=github&utm_medium=desk_home&utm_campaign=before-after-studio&utm_content=kit) · [Get both originals and three video sizes](desk-reveal/)
+
+[![Find the striped tail under the sketchbook](desk-reveal/two-photos.jpg)](https://teruns.com/before-after-studio?sample=desk&utm_source=github&utm_medium=desk_cover&utm_campaign=before-after-studio&utm_content=kit)
+
 **Can a lantern make the same bowl of ramen look hotter?** [Drag the divider](https://teruns.com/playground/bowl?effect=wipe&utm_source=github&utm_medium=visuals&utm_campaign=before-after-studio&utm_content=bowl) and watch the egg yolk. Try it yourself with **Use my own photos**. Pick two shots from the same angle, then choose **Save video**. [Browse all scenes and the offline viewer](https://github.com/Haihe2026/awesome-ai-motion-examples).
 
 **Shipping a UI fix?** [Show before and after screenshots in a GitHub pull request](pr-screenshots/) with a copyable Markdown table, a CSS demo and one FFmpeg command for a README GIF.
